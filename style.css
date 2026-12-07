@@ -2767,3 +2767,267 @@ body.transitioning {
     transform: translateX(5px);
     color: #ffffff;
 }
+
+/* =====================================
+   SONG STUDIO - MILITARY CAMO THEME
+===================================== */
+
+:root {
+    --navy: #667344;
+    --navy-dark: #252D1D;
+    --black: #0B100B;
+    --blue: #E98B35;
+    --white: #F5F3E9;
+    --gray: #B9BEA9;
+}
+
+/* NỀN CHÍNH */
+body {
+    background: linear-gradient(
+        135deg,
+        #252D1D 0%,
+        #11170F 50%,
+        #080B07 100%
+    );
+}
+
+/* INTRO */
+.intro,
+#page-transition {
+    background: linear-gradient(
+        135deg,
+        #667344 0%,
+        #252D1D 55%,
+        #0B100B 100%
+    );
+}
+
+/* HEADER */
+.header {
+    background: rgba(15, 21, 13, 0.92);
+    border-bottom-color: rgba(233, 139, 53, 0.2);
+}
+
+/* MENU */
+.nav a:hover,
+.nav a.active,
+.nav a:not(.contact-btn):hover,
+.nav a.active:not(.contact-btn) {
+    color: #E98B35;
+}
+
+.nav a:not(.contact-btn)::after {
+    background: #E98B35;
+}
+
+.contact-btn {
+    border-color: #E98B35;
+}
+
+.contact-btn:hover {
+    background: #E98B35;
+    color: #0B100B !important;
+}
+
+/* HERO */
+.hero {
+    background: #151B12;
+}
+
+.overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(8, 13, 8, 0.92) 0%,
+        rgba(22, 31, 17, 0.72) 50%,
+        rgba(8, 13, 8, 0.35) 100%
+    );
+}
+
+.slide-label,
+.slide-content h1 span,
+.section-label,
+.section-title span {
+    color: #E98B35;
+}
+
+/* BUTTON */
+.main-btn:hover {
+    background: #E98B35;
+    border-color: #E98B35;
+    color: #0B100B;
+}
+
+/* ABOUT */
+.about {
+    background: linear-gradient(
+        135deg,
+        #252D1D,
+        #10160E
+    );
+}
+
+.about-heading h2 span,
+.text-btn {
+    color: #E98B35;
+}
+
+/* SERVICES */
+.services {
+    background: #10160E;
+}
+
+.service-card {
+    background: linear-gradient(
+        145deg,
+        #3B472B,
+        #20291A 55%,
+        #10160E
+    );
+    border-color: rgba(233, 139, 53, 0.18);
+}
+
+.service-card:hover {
+    border-color: rgba(233, 139, 53, 0.65);
+}
+
+.service-card::before {
+    background: radial-gradient(
+        circle,
+        rgba(233, 139, 53, 0.18),
+        transparent 70%
+    );
+}
+
+.service-number,
+.service-link {
+    color: #E98B35;
+}
+
+/* PROJECTS */
+.projects {
+    background: linear-gradient(
+        120deg,
+        #20291A,
+        #0B100B
+    );
+}
+
+.project-box {
+    background: linear-gradient(
+        135deg,
+        #3B472B,
+        #10160E
+    );
+}
+
+.project-box span,
+.project-category {
+    color: #E98B35;
+}
+
+.project-card:hover {
+    border-color: rgba(233, 139, 53, 0.55);
+}
+
+.project-arrow,
+.project-card:hover .project-arrow {
+    color: #E98B35;
+}
+
+/* VISION - MISSION - VALUES */
+.vision-section {
+    background: linear-gradient(
+        135deg,
+        #0B100B,
+        #252D1D 50%,
+        #080B07
+    );
+}
+
+.vision-card {
+    background: linear-gradient(
+        145deg,
+        #3B472B,
+        #20291A
+    );
+}
+
+.vision-card::before {
+    background: #E98B35;
+}
+
+.vision-card:hover {
+    border-color: rgba(233, 139, 53, 0.55);
+}
+
+.vision-icon,
+.vision-number {
+    color: #E98B35;
+}
+
+/* CONTACT */
+.contact {
+    background: radial-gradient(
+        ellipse at center,
+        #3B472B 0%,
+        #20291A 45%,
+        #0B100B 100%
+    );
+}
+
+.contact h2 span {
+    color: #E98B35;
+}
+
+/* POPUP */
+.modal-box {
+    background: linear-gradient(
+        135deg,
+        #3B472B,
+        #151B12
+    );
+    border-color: rgba(233, 139, 53, 0.4);
+}
+
+.modal-close:hover,
+.contact-social a:hover {
+    color: #E98B35;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #E98B35;
+}
+
+.submit-btn {
+    background: #E98B35;
+    color: #11150D;
+}
+
+.submit-btn:hover {
+    background: #F5A34F;
+}
+
+/* FOOTER */
+.footer {
+    background: linear-gradient(
+        135deg,
+        #252D1D,
+        #10160E 55%,
+        #080B07
+    );
+    border-top-color: rgba(233, 139, 53, 0.2);
+}
+
+.footer-icon,
+.footer-contact-item a:hover,
+.footer-links a:hover {
+    color: #E98B35;
+}
+
+/* MOBILE MENU */
+@media (max-width: 900px) {
+    .nav {
+        background: #151B12;
+    }
+}
